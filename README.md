@@ -1086,7 +1086,7 @@ Co-Founder @signlanguagetech  | [https://tech-andgar.me](https://https://tech-an
   </tr>
 </table>
 
-## Following <kbd>591</kbd>
+## Following <kbd>592</kbd>
 
 <table>
   <tr>
@@ -5281,6 +5281,13 @@ Co-Founder @signlanguagetech  | [https://tech-andgar.me](https://https://tech-an
       </a>
     </td>
     <td width="150" align="center">
+      <a href="https://github.com/arjaythedev">
+        <img src="https://avatars.githubusercontent.com/u/187344207?v=4" width="50" />
+        <br />
+        arjaythedev
+      </a>
+    </td>
+    <td width="150" align="center">
       <a href="https://github.com/shareAI-lab">
         <img src="https://avatars.githubusercontent.com/u/189210346?v=4" width="50" />
         <br />
@@ -5294,6 +5301,7 @@ Co-Founder @signlanguagetech  | [https://tech-andgar.me](https://https://tech-an
         withstudiocms
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/lynx-family">
         <img src="https://avatars.githubusercontent.com/u/200909301?v=4" width="50" />
@@ -5301,7 +5309,6 @@ Co-Founder @signlanguagetech  | [https://tech-andgar.me](https://https://tech-an
         lynx-family
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/htx-studio">
         <img src="https://avatars.githubusercontent.com/u/208568155?v=4" width="50" />
@@ -5330,6 +5337,7 @@ Co-Founder @signlanguagetech  | [https://tech-andgar.me](https://https://tech-an
         merge-forward
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/SantanderAI">
         <img src="https://avatars.githubusercontent.com/u/284004589?v=4" width="50" />
@@ -5337,15 +5345,12 @@ Co-Founder @signlanguagetech  | [https://tech-andgar.me](https://https://tech-an
         SantanderAI
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Desert-Ant-Labs">
         <img src="https://avatars.githubusercontent.com/u/293584415?v=4" width="50" />
         <br />
         Desert-Ant-Labs
       </a>
-    </td>
-    <td width="150" align="center">
     </td>
     <td width="150" align="center">
     </td>
